@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وقت المغامرة — أرض أوو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+
+  <main class="shell">
+    <header class="brand" id="brand">
+      <p class="brand-mark">وقت المغامرة</p>
+      <h1 class="title">أرض أوو</h1>
+      <p class="tagline">اجمع الكنوز، تجنّب الجليد، وأنقذ المملكة!</p>
+      <div class="cta-row">
+        <button type="button" class="btn primary" id="startBtn">ابدأ المغامرة</button>
+        <button type="button" class="btn ghost" id="howtoBtn">كيف تلعب؟</button>
+      </div>
+    </header>
+
+    <section class="hud" id="hud" hidden>
+      <div class="hud-item"><span>الكنوز</span><strong id="score">0</strong></div>
+      <div class="hud-item"><span>المستوى</span><strong id="level">1</strong></div>
+      <div class="hud-item hearts" id="lives" aria-label="الأرواح">❤️❤️❤️</div>
+    </section>
+
+    <canvas id="game" width="960" height="540" hidden></canvas>
+
+    <aside class="panel" id="howto" hidden>
+      <h2>كيف تلعب؟</h2>
+      <ul>
+        <li>حرّك <strong>فين</strong> بأسهم الاتجاه أو WASD</li>
+        <li>اجمع <strong>الحلوى والجواهر</strong> لترفع نتيجتك</li>
+        <li>تجنّب كرات <strong>ملك الجليد</strong> والوحوش</li>
+        <li>المس <strong>جيك</strong> لتحصل على درع مؤقت</li>
+        <li>وصّل لكل الكنوز لتنتقل للمستوى التالي</li>
+      </ul>
+      <button type="button" class="btn primary" id="closeHowto">تمام، يلا!</button>
+    </aside>
+
+    <section class="overlay" id="overlay" hidden>
+      <div class="overlay-card">
+        <h2 id="overlayTitle">انتهت المغامرة</h2>
+        <p id="overlayText"></p>
+        <button type="button" class="btn primary" id="restartBtn">العب من جديد</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
