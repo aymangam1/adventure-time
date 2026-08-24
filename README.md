@@ -6,7 +6,7 @@
 
 بعد النشر على GitHub Pages:
 
-**https://aymangam1.github.io/adventure-time-ooo/**
+**https://aymangam1.github.io/adventure-time/**
 
 ## التشغيل محليًا
 
